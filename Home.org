@@ -1,7 +1,8 @@
+* Guix Package Recipe
+
 The package recipe for Guix.  You may have to adapt the hash, though hopefully not.
 
-
-`
+#+BEGIN_SRC scheme
 ;; guix.scm --- GNU Guix package recipe    -*- coding: utf-8 -*-
 ;;
 ;; Copyright (C) 2015 Alex Sassmannshausen <alex@pompo.co>
@@ -72,4 +73,4 @@ The package recipe for Guix.  You may have to adapt the hash, though hopefully n
   (description "Guile-config is a library enhancing (ice-9 getopt-long).")
   (home-page "https://github.com/a-sassmannshausen/guile-config")
   (license gpl3+))
-`
+#+END_SRC
